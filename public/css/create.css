@@ -1,0 +1,48 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+
+}
+input{
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 25px;
+}
+button{
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 20px auto;
+    justify-content: center;
+    align-items: center;
+}
+input[type="file"]{
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+.inputImg{
+    border-radius: 20px;
+}
+main h1{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    height: auto;
+    width: 100%;
+}

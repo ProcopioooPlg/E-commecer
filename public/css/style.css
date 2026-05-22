@@ -1,0 +1,141 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: whitesmoke;
+    color: black;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(14, 13, 13);
+    color: white;
+}
+
+
+.categoria{
+    display: flex;
+    justify-content:space-around;
+    padding: 10px;
+}
+.categoria a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+
+.navMain{
+    display: flex;
+    align-items: center;
+    padding-top: 30px;
+    justify-content: space-around;
+    width: 100%;
+}
+.navMain .userActions a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navMain .userActions img{
+    height: 25px;
+}
+.navMain .userActions{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.userActions button{
+    border: none;
+    background-color:none;
+    color: black;
+    font-size: 30px;
+}
+
+
+
+.navMain .search input{
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+}
+.navMain .search button{
+    border: none;
+    background-color:none;
+    color: white;
+    justify-self: center;
+    align-items: center;
+    
+}
+.navMain .search button img{
+    height: 25px;
+}
+.navMain .search {
+  display: flex;
+    align-items: center;
+}
+
+
+
+.mainCard{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.produto img{
+    width: 200px;
+    height: 200px;
+}
+.produto{
+    gap: 10px;
+    padding: 20px;
+    border: 2px black solid;
+    border-radius: 5px;
+}
+.produto button{
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background-color: rgb(14, 13, 13);
+    color: white;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 767px)   
+{
+    nav{
+        width: 100%;
+    }
+    .navMain{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .navMain h1{
+        font-size: 40px;
+    }
+    .mainCard{
+       justify-content: center;
+        align-items: center;
+    }
+
+}
